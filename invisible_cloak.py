@@ -9,9 +9,9 @@ cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
 if not cap.isOpened():
     cap = cv2.VideoCapture(0)
 
-# ─────────────────────────────────────────────────────────────────
+# ────────────────────────────────────────────────────────────────
 # STEP 1: Background Capture
-# ─────────────────────────────────────────────────────────────────
+# ────────────────────────────────────────────────────────────────
 print("Capturing background... Please stay out of the frame!")
 
 # Wait for camera auto-exposure to adjust to the light
